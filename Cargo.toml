@@ -1,0 +1,22 @@
+[package]
+name = "codac"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+base64 = "0.22"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4", features = ["derive"] }
+directories = "6"
+fs2 = "0.4"
+keyring = "3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tempfile = "3"
+toml = "0.8"
+
+[dev-dependencies]
+pretty_assertions = "1"
+serial_test = "3"
